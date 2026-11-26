@@ -26,7 +26,7 @@ const projects = [
         to a complete end-to-end practice experience.
       </>,
     ],
-    live: "https://rehearse-aicoach.up.railway.app",
+    live: "https://rehearse.up.railway.app",
     github: "https://github.com/zobdhillon/Rehearse",
     fallbackImage: rehearseImg,
     useFrame: false,
@@ -52,18 +52,18 @@ const projects = [
         sharing and an activity feed — all built with Laravel and Tailwind.
       </>,
     ],
-    live: "https://devlogss.up.railway.app/",
+    live: "https://devlogs-zob.up.railway.app/",
     github: "https://github.com/zobdhillon/devlogs",
     fallbackImage: devlogsCoverImg,
     useFrame: false,
     devices: {
       laptop: {
-        url: "https://devlogss.up.railway.app/#demo",
+        url: "https://devlogs-zob.up.railway.app/#demo",
         w: 1440,
         h: 900,
       },
       phone: {
-        url: "https://devlogss.up.railway.app/",
+        url: "https://devlogs-zob.up.railway.app/",
         w: 390,
         h: 844,
       },
@@ -111,13 +111,13 @@ const projects = [
         resume current.
       </>,
     ],
-    live: "https://resumejson.up.railway.app/",
+    live: "https://resume-zob.up.railway.app/",
     github: "https://github.com/zobdhillon/Resume",
     fallbackImage: resumeImg,
     useFrame: false,
     devices: {
-      laptop: { url: "https://resumejson.up.railway.app/", w: 1440, h: 900 },
-      phone: { url: "https://resumejson.up.railway.app/print", w: 390, h: 844 },
+      laptop: { url: "https://resume-zob.up.railway.app/", w: 1440, h: 900 },
+      phone: { url: "https://resume-zob.up.railway.app/print", w: 390, h: 844 },
     },
     flip: true,
   },

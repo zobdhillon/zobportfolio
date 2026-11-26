@@ -227,8 +227,9 @@ export default function About() {
                 src={profilePic}
                 alt="Portrait of Zobia"
                 style={{
+                  display: "block",
                   width: "100%",
-                  height: "100%",
+                  height: "calc(100% + 12px)",
                   objectFit: "cover",
                   objectPosition: "center top",
                   filter: "grayscale(100%)",
@@ -247,7 +248,7 @@ export default function About() {
         }
         .reveal.show {
           opacity: 1;
-          transform: translateY(0);
+          transform: none;
         }
         @media (prefers-reduced-motion: reduce) {
           .reveal {

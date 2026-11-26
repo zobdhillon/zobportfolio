@@ -15,7 +15,7 @@ const projects = [
     description:
       "AI-powered interview practice platform with real-time feedback, scoring, and session tracking.",
     tags: ["Laravel", "PHP", "MySQL", "Groq API"],
-    live: "https://rehearse-aicoach.up.railway.app",
+    live: "https://rehearse.up.railway.app",
     github: "https://github.com/zobdhillon/Rehearse",
     image: rehearseImg,
   },
@@ -25,7 +25,7 @@ const projects = [
     description:
       "A full stack developer social platform. Create posts, track learning progress and interact with other developers.",
     tags: ["Laravel", "PHP", "MySQL", "Tailwind"],
-    live: "https://devlogss.up.railway.app/",
+    live: "https://devlogs-zob.up.railway.app/",
     github: "https://github.com/zobdhillon/devlogs",
     image: devlogsImg,
   },
@@ -45,7 +45,7 @@ const projects = [
     description:
       "Dynamic resume generator that renders your resume from a single JSON data file and generates PDF output.",
     tags: ["Laravel", "PHP", "JavaScript", "JSON", "DomPDF"],
-    live: "https://resumejson.up.railway.app/",
+    live: "https://resume-zob.up.railway.app/",
     github: "https://github.com/zobdhillon/Resume",
     image: resumeImg,
   },
